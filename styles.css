@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #3a8608;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0px 5px 10px rgba(30, 196, 44, 0.1);
+}
+
+/* 🔹 ปรับดีไซน์ปุ่มนำทางให้สวยขึ้น */
+nav {
+    background-color: #12804c;
+    padding: 15px 0;
+    border-bottom: 4px solid #a204fd;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 12px 20px;
+    background-color: #1eada1;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* 🔹 เอฟเฟกต์โฮเวอร์ */
+nav ul li a:hover {
+    background-color: #bf360c;
+    color: #ffe0b2;
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* 🔹 คอนเทนต์ */
+.content {
+    padding: 35px;
+    text-align: justify;
+    background: rgb(191, 236, 229);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    margin: 25px auto;
+    max-width: 900px;
+}
+
+/* 🔹 วิดีโอ */
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.video-item {
+    flex: 1 1 calc(50% - 20px);
+    max-width: 560px;
+}
+
+.video-item iframe {
+    width: 100%;
+    height: 320px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* ทำให้วิดีโอแสดงเป็นแถวเดียวเมื่ออยู่บนมือถือ */
+@media (max-width: 768px) {
+    .video-item {
+        flex: 1 1 100%;
+    }
+}
+
+/* 🔹 ปรับแต่งเมนู */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 คอลัมน์ */
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    background: #aded96;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item h3 {
+    color: #ff5722;
+    font-size: 20px;
+}
+
+.menu-item p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* 🔹 ปุ่มกดดูวิธีทำ */
+.btn {
+    display: inline-block;
+    background: #a959f5;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background: #14cfb0;
+    transform: scale(1.05);
+}
+
+/* ทำให้แสดงเป็น 1 คอลัมน์เมื่อจอเล็ก */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* 🎨 ปรับสีปุ่มให้เข้ากับสีของผลไม้ */
+.orange-btn { background-color: #FF9800; }    /* ส้ม */
+.watermelon-btn { background-color: #E91E63; } /* แตงโม */
+.lemon-btn { background-color: #FDD835; }      /* มะนาว */
+.apple-btn { background-color: #4CAF50; }      /* แอปเปิ้ลเขียว */
+.guava-btn { background-color: #8BC34A; }      /* ฝรั่ง */
+.tomato-btn { background-color: #D32F2F; }     /* มะเขือเทศ */
+.carrot-btn { background-color: #FF5722; }     /* แครอท */
+.passionfruit-btn { background-color: #9C27B0; } /* เสาวรส */
+.pomegranate-btn { background-color: #C2185B; } /* ทับทิม */
+.berry-btn { background-color: #673AB7; }      /* เบอร์รี่ */
+
+/* 🔹 หัวข้อ */
+h2 {
+    color: #ff5722;
+    font-size: 24px;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.team-member {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 280px;
+    transition: transform 0.3s;
+}
+
+.team-member:hover {
+    transform: scale(1.05);
+}
+
+.team-member img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.team-member h3 {
+    color: #ff6600;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.team-member p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* 🔹 ฟุตเตอร์ */
+footer {
+    background-color: #0b8a55;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 20px;
+    margin-top: 20px;
+}
